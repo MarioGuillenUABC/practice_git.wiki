@@ -25,13 +25,31 @@
 * Finalmente "git push" actualiza el repositorio online.
 
 ![Screenshot 6](https://user-images.githubusercontent.com/81935360/114117067-c3112b80-989a-11eb-9662-616f6ac2cbc1.png)
+
+5. Una vez usado el comando "git push" se queria aprender su contraparte inversa "git pull", este nuevo comando actualiza el repositorio local para concordar con el online, por lo tanto se agrego el archivo info.md desde la pagina GitHub y se ejecuto el comando en la consola local.
+ 
 ![Screenshot 7](https://user-images.githubusercontent.com/81935360/114117086-cad0d000-989a-11eb-95b1-b56c83c4940f.png)
 
+6. A continuacion se trabajo en entender el uso de las Branches dentro de Git, para esto se usaron los siguientes comandos:
+
+* "git status" nos indica tanto en que branch nos encontramos como cuales existen dentro del repositorio.
+ 
 ![Screenshot 8](https://user-images.githubusercontent.com/81935360/114117109-d2907480-989a-11eb-81c7-4251820a3175.png)
+
+* "git checkout" permite cambiar la branch en la que te encuentras, ademas este comando también puede crear nuevas branches. Después de ejecutar el comando se utiliza nuevamente "git status" para confirmar el cambio
+
 ![Screenshot 9](https://user-images.githubusercontent.com/81935360/114117125-d9b78280-989a-11eb-8c8f-3ca2a3311101.png)
+
+* Para generar un cambio visible en este branch modificamos el contenido de README.txt y comprobamos el cambio con "git status"
+
 ![Screenshot 10](https://user-images.githubusercontent.com/81935360/114117150-e8059e80-989a-11eb-97aa-6aa5d2405e90.png)
+
+* Volvemos a utilizar "git commit" para preparar la siguiente actualización. Ademas visualizamos las diferencias en las diferentes branches. 
+
 ![Screenshot 11](https://user-images.githubusercontent.com/81935360/114117164-efc54300-989a-11eb-862c-fed13f4f4f0e.png)
 ![Screenshot 12](https://user-images.githubusercontent.com/81935360/114117198-fe135f00-989a-11eb-8c89-6317658e9c67.png)
+
+*Para subir esta nueva branch a GitHub se utiliza el comando "git push --set-upstream origin Feature" 
 ![Screenshot 13](https://user-images.githubusercontent.com/81935360/114117212-0a97b780-989b-11eb-8417-c342cd312f1a.png)
 ![Screenshot 14](https://user-images.githubusercontent.com/81935360/114117221-11bec580-989b-11eb-9c34-801cf51fd2fa.png)
 
