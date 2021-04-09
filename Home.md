@@ -40,19 +40,24 @@
 
 ![Screenshot 9](https://user-images.githubusercontent.com/81935360/114117125-d9b78280-989a-11eb-8c8f-3ca2a3311101.png)
 
-* Volvemos a utilizar "git commit" para preparar la siguiente actualización. Ademas visualizamos las diferencias en las diferentes branches. 
+* Volvemos a utilizar "git commit" para preparar la siguiente actualización. 
 
 ![Screenshot 10](https://user-images.githubusercontent.com/81935360/114117150-e8059e80-989a-11eb-97aa-6aa5d2405e90.png)
 
-* Para subir esta nueva branch a GitHub se utiliza el comando "git push --set-upstream origin Feature" 
-
+ 
+* Visualizamos las diferencias en las diferentes branches. 
 ![Screenshot 11](https://user-images.githubusercontent.com/81935360/114117164-efc54300-989a-11eb-862c-fed13f4f4f0e.png)
 
-* Con el comando "git diff" se pueden comparar las diferencias entre la branch actual y otra
+* Para subir esta nueva branch a GitHub se utiliza el comando "git push --set-upstream origin Feature"
+
 ![Screenshot 12](https://user-images.githubusercontent.com/81935360/114117198-fe135f00-989a-11eb-8c89-6317658e9c67.png)
 
+* Con el comando "git diff" se pueden comparar las diferencias entre la branch actual y otra
 
 ![Screenshot 13](https://user-images.githubusercontent.com/81935360/114117212-0a97b780-989b-11eb-8417-c342cd312f1a.png)
+
+* Después se va a la pagina de GitHub y se realiza el Merge pull request para unir las dos branches
+
 ![Screenshot 14](https://user-images.githubusercontent.com/81935360/114117221-11bec580-989b-11eb-9c34-801cf51fd2fa.png)
 
 ![Screenshot 15](https://user-images.githubusercontent.com/81935360/114117232-17b4a680-989b-11eb-8d03-ad05bac8d1bb.png)
