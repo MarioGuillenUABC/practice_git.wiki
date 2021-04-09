@@ -1,11 +1,21 @@
 # Reporte de práctica 1: Introducción a Git
 ## Procedimiento:
-
+ 
+1. Primero creamos un nuevo repositorio en la pagina de GitHub sobre el cual se tabajará. Para poder utilizarlo en nuestra computadora local se clono a la carpeta deseada utilizando el comando "git clone" y el url proporcionado por GitHub. 
 ![Screenshot 1](https://user-images.githubusercontent.com/81935360/114116864-4da55b00-989a-11eb-9a9d-bc6d0f8a33ce.png)
+
+2. Para asegurarnos que este repositorio local este conectado con el online se utilizo el comando "git status", este ademas nos indica cuando existen diferencias entre la version local y online, como acabamos de generar el repositorio aun no hay diferencias. 
 ![Screenshot 2](https://user-images.githubusercontent.com/81935360/114117020-a4ab3000-989a-11eb-96e1-4965dad38847.png)
+
+3. Para probar la funcionalidad mencionada anteriormente del comando "git status" se agrego un archivo nuevo a la carpeta local llamad Hello-World.txt, posteriormente se ejecuto el comando y se obtuvo la siguiente respuesta.
 ![Screenshot 3](https://user-images.githubusercontent.com/81935360/114117035-ac6ad480-989a-11eb-9e21-724e2dca5b8d.png)
+
+4. Con la finalidad de actualizar la version online del repositorio a la nueva version local se ejecutaron los siguientes comandos:
+* "git add Hello-World.txt" Esto indica que queremos actualizar este archivo en el repositorio online, ademas volvemos a utilizar un git status para verificar que esto se haya hecho exitosamente, esto se confirma cuando git nos informa que se agregara el nuevo archivo en el siguiente commit.
 ![Screenshot 4](https://user-images.githubusercontent.com/81935360/114117040-b391e280-989a-11eb-88e7-4af8e78d5496.png)
+* "git commit" esto guarda el cambio en el repositorio local de forma oficial, ademas se agrega un comentario explicando el cambio que hemos hecho.
 ![Screenshot 5](https://user-images.githubusercontent.com/81935360/114117052-bab8f080-989a-11eb-8c83-095adfd047e7.png)
+* Finalmente "git push" actualiza el repositorio online.
 ![Screenshot 6](https://user-images.githubusercontent.com/81935360/114117067-c3112b80-989a-11eb-9662-616f6ac2cbc1.png)
 ![Screenshot 7](https://user-images.githubusercontent.com/81935360/114117086-cad0d000-989a-11eb-95b1-b56c83c4940f.png)
 
